@@ -1345,6 +1345,12 @@ section,
   margin-bottom: 10px;
 }
 
+.skills .skill-box p {
+  font-size: 14px;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  margin-bottom: 0;
+}
+
 .skills .skill-box .skill-tooltip {
   font-size: 14px;
   color: color-mix(in srgb, var(--default-color), transparent 30%);
